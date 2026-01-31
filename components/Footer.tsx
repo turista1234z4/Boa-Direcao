@@ -1,6 +1,6 @@
 export default function Footer() {
   return (
-    <footer className="w-full bg-gray-100 border-t">
+    <footer className="w-full border-t">
       <div className="max-w-6xl mx-auto px-4 py-10 text-sm text-gray-600">
         <div className="flex flex-col md:flex-row justify-between gap-6">
           

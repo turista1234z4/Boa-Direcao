@@ -1,6 +1,6 @@
 export default function InstructorCTA() {
   return (
-    <section className="w-full bg-blue-600 text-white">
+    <section className="w-full bg-blue-500 text-white">
       <div className="max-w-6xl mx-auto px-4 py-20 text-center">
         <h2 className="text-3xl font-bold">
           Você é instrutor de direção?
@@ -18,10 +18,11 @@ export default function InstructorCTA() {
 
         <div className="mt-8">
           <a
-            href="/cadastro"
+            href="https://wa.me/5519982500424"
             className="inline-block bg-white text-blue-600 px-8 py-4 rounded-lg font-semibold hover:bg-gray-100 transition"
+            target="_blank"
           >
-            Cadastrar como instrutor
+            Seja um dos primeiros a se cadastrar
           </a>
         </div>
       </div>

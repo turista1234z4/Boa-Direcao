@@ -1,6 +1,6 @@
 export default function Hero() {
   return (
-    <section className="w-full bg-white">
+    <section className="w-full">
       <div className="max-w-6xl mx-auto px-4 py-20 text-center">
         <h1 className="text-4xl md:text-5xl font-bold text-gray-900">
           Encontre instrutores de direção em Campinas e região

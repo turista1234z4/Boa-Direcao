@@ -1,6 +1,6 @@
 export default function InstrutoresHero() {
   return (
-    <section className="py-20 bg-gray-50 text-center">
+    <section className="py-20 text-center">
       <h1 className="text-4xl font-bold mb-4">
         Instrutores qualificados fazem toda a diferença
       </h1>

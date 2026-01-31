@@ -6,7 +6,7 @@ import InstructorCTA from "@/components/InstructorCTA";
 
 export default function Home() {
   return (
-    <main className="max-w-4xl mx-auto px-3 py-14 bg-gray-50">
+    <main className="max-w-4xl mx-auto px-3 py-14">
       <Hero>
       </Hero>
       <HowItWorks>

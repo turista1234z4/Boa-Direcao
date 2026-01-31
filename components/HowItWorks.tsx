@@ -1,6 +1,6 @@
 export default function HowItWorks() {
   return (
-    <section className="w-full bg-gray-50">
+    <section className="w-full">
       <div className="max-w-6xl mx-auto px-4 py-20">
         <h2 className="text-3xl font-bold text-center text-gray-900">
           Como funciona
